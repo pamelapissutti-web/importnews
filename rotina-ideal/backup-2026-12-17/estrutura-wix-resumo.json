@@ -1,0 +1,135 @@
+{
+  "_info": "Backup somente leitura da estrutura comercial do site Pâmela Pissutti (Wix, siteId 6eac2cc1-c41e-4cb9-8a98-f924aa7184e9), capturado em 2026-12-17. Nenhuma alteração foi feita no site. Os textos integrais dos termos dos dois planos centrais estão em termos-atuais-verbatim.md. Planos fora do escopo (e-books, Clube de Mães, etc.) estão só em resumo: o Wix continua sendo a fonte.",
+  "planos_centrais": [
+    {
+      "papel_hoje": "Plano de 28 dias (vira ESSENCIAL)",
+      "id": "9bcb52ce-070c-42dc-8f6c-53118c4abafe",
+      "name": "A Rotina Ideal",
+      "slug": "a-rotina-ideal",
+      "revision": "65",
+      "updatedDate": "2026-11-26T15:53:36.595Z",
+      "description": "Para quem quer construir a rotina e ser acompanhada de perto durante a adaptação.\n\nMora fora do Brasil? Na hora de pagar, escolha PayPal.",
+      "price_BRL": "956.4",
+      "billing": { "period": "DAY", "count": 28, "startType": "ON_PURCHASE", "endType": "CYCLES_COMPLETED", "cycles": 1 },
+      "pricingVariantId": "7447e5bb-bc87-4e3f-a333-fa48b1a08afc",
+      "visibility": "PUBLIC",
+      "buyable": true,
+      "archived": false,
+      "buyerCanCancel": true,
+      "formId": "8e98866d-330f-42cf-9d6c-3e3e892cff94",
+      "termsAndConditionsSettings": { "acceptRequired": true, "acceptedByDefault": false },
+      "perks": [
+        "Formulário de análise da rotina atual",
+        "Videochamada individual de 1 hora",
+        "Envio da rotina no mesmo dia, por WhatsApp",
+        "Acompanhamento 3x por semana por 28 dias corridos",
+        "28 dias de acesso ao plano PRO do app RotinIA, compartilhado com a Pâmela",
+        "Videochamada de encerramento"
+      ],
+      "thankYouPage": {
+        "title": "Obrigada pela sua inscrição!",
+        "message": "A Pâmela entrará em contato com você pelo WhatsApp em até 1 dia útil para adicionar ao Grupo.",
+        "buttonText": "Obrigada!",
+        "buttonLink": "https://wa.me/5511967227616?text=Ol%C3%A1,%20efetuei%20a%20compra%20da%20Rotina%20Ideal.%20Aguardo%20ser%20adicionada%20ao%20grupo."
+      },
+      "termsAndConditions": "ver termos-atuais-verbatim.md (seção 1)"
+    },
+    {
+      "papel_hoje": "Mentoria avulsa (permanece separada dos 3 planos)",
+      "id": "98a2e6ec-c52a-459c-84f3-42ba0fa0ad29",
+      "name": "A Rotina Ideal · Plano Avulso",
+      "slug": "a-rotina-ideal-plano-avulso",
+      "revision": "6",
+      "updatedDate": "2026-11-26T15:53:36.361Z",
+      "description": "Para quem quer um ajuste pontual ou conhecer a metodologia antes de decidir.\n\nMora fora do Brasil? Na hora de pagar, escolha PayPal.",
+      "price_BRL": "365",
+      "billing": { "period": "DAY", "count": 7, "startType": "ON_PURCHASE", "endType": "CYCLES_COMPLETED", "cycles": 1 },
+      "pricingVariantId": "3e5d40cc-0d6f-4a79-b813-b7273040db6e",
+      "visibility": "PUBLIC",
+      "buyable": true,
+      "archived": false,
+      "buyerCanCancel": true,
+      "formId": "8e98866d-330f-42cf-9d6c-3e3e892cff94",
+      "termsAndConditionsSettings": { "acceptRequired": true, "acceptedByDefault": false },
+      "perks": [
+        "Formulário de análise da rotina atual",
+        "Videochamada individual de 1 hora",
+        "Envio da rotina no mesmo dia, por WhatsApp",
+        "E-book personalizado em até 3 dias úteis"
+      ],
+      "extendedFields": { "@groups/group-settings": { "groupsAutoJoin": true } },
+      "cashback_vigente": "Se contratar a mentoria completa em até 7 dias corridos após a videochamada do Plano Avulso, o valor pago vira cashback e é abatido integralmente da mentoria completa (detalhes nos termos).",
+      "termsAndConditions": "ver termos-atuais-verbatim.md (seção 2)"
+    }
+  ],
+  "rotinia_planos_assinatura_app (provável '360' — A CONFIRMAR com a Pâmela)": [
+    { "name": "RotinIA Mensal", "id": "9947da01-f68e-47b6-94fe-969b0cb7d832", "price": "49.90", "period": "1 mês, recorrente", "buyable": false },
+    { "name": "RotinIA Mensal + Kit de e-books", "id": "a10d9639-42f8-4a00-9127-5202ccb3f8fc", "price": "49.90", "period": "1 mês, recorrente", "buyable": false },
+    { "name": "RotinIA Semestral", "id": "622f7873-68c3-4bcf-a1e1-880e491c1fb2", "price": "239.40", "period": "6 meses", "buyable": false },
+    { "name": "RotinIA Semestral + Kit de e-books", "id": "0294f832-ba59-4dfc-96b2-16e21dec7cb4", "price": "292.80", "period": "6 meses", "buyable": false },
+    { "name": "RotinIA Semestral · Black November", "price": "143.64", "period": "6 meses", "buyable": false },
+    { "name": "RotinIA Semestral + Kit · Black November", "price": "197.04", "period": "6 meses", "buyable": false },
+    { "name": "RotinIA Anual · 12x de R$ 34,90", "id": "7ca0e594-5fea-4b55-85b5-91d9a9415ecf", "price": "418.80", "period": "12 meses", "buyable": false },
+    { "name": "RotinIA Anual + Kit · 12x de R$ 39,90", "id": "e2fed715-5b20-4618-9bec-55a8793487f1", "price": "478.80", "period": "12 meses", "buyable": false },
+    { "name": "RotinIA Anual · Black · 12x de R$ 17,45", "price": "209.40", "period": "12 meses", "buyable": false },
+    { "name": "RotinIA Anual + Kit · Black · 12x de R$ 22,45", "price": "269.40", "period": "12 meses", "buyable": false },
+    { "name": "RotinIA Clube de Mães", "price": "0", "period": "1 mês", "visibility": "PRIVATE", "buyable": false }
+  ],
+  "arquivados_nao_a_venda": [
+    { "name": "Amamentar com Equilíbrio +A Rotina Ideal", "id": "6f2bb7fd-b7f2-4902-89d5-793bbb018a9a", "price": "716.90", "period": "28 dias", "archived": true },
+    { "name": "COMBO Clube de Mães + A Rotina Ideal", "id": "b8b759d1-a17e-42f2-84f4-aaa3a753046e", "price": "49.90/mês + taxa única 567.00", "archived": true },
+    { "name": "Amamentar com Equilibrio (2 versões)", "archived": true }
+  ],
+  "outros_planos_a_venda_fora_do_escopo": [
+    "Clube de Mães (Mensal ×2, Trimestral ×2, Semestral ×2)",
+    "Rastreio Neurodesenvolvimento Infantil (R$ 19,90)",
+    "E-books: Antes da Rotina; Meu bebê de 0 a 3 meses; 4 a 5 meses; Desmame Gradual Sem Choro; Desafio A Noite dos Sonhos; Berço Sem Choro"
+  ],
+  "formularios": [
+    { "id": "b58da0af-4b14-4da7-8773-298db2b89a6c", "name": "Formulário - A Rotina Ideal", "fields": 31, "updated": "2025-02-17" }
+  ],
+  "forms_ligados_aos_planos": {
+    "formId 8e98866d-330f-42cf-9d6c-3e3e892cff94": "A Rotina Ideal e Plano Avulso",
+    "formId fded0931-b171-4cb6-aad9-5d392d72e524": "Clube de Mães",
+    "formId a19c8ec9-0852-4102-9eeb-6a4c7fbfdb61": "Combo (arquivado)"
+  },
+  "programas_online": [
+    { "id": "26bec743-8cd3-4a0e-a5a2-285bbe7437a5", "title": "Sono Infantil", "status": "DRAFT", "price": "R$ 97", "updated": "2026-10-01" }
+  ],
+  "automacoes": {
+    "total": 152,
+    "por_origem": { "PREINSTALLED": 145, "USER": 3, "RECIPE": 2, "APPLICATION": 2 },
+    "personalizadas_ativas": [
+      "Novo fluxo \"automação\" (USER) — falha de pagamento em programa online → e-mail",
+      "RotinIA: pedido de saque de comissão (USER) — cria tarefa de pagamento PIX a partir da coleção RotinIASaques",
+      "Recupere carrinhos abandonados com 2 emails (RECIPE)",
+      "Enviar email aos clientes se um pagamento precisar ser reenviado (RECIPE)",
+      "Receba a visão geral das vendas por email (APPLICATION)"
+    ],
+    "personalizadas_inativas": ["Envie email aos clientes com carrinhos abandonados (USER)", "Melhore o SEO do catálogo (APPLICATION)"],
+    "pre_instaladas_ativas_que_tocam_compra_e_agenda": [
+      "Welcome new Pricing Plans customers (plan_purchased)",
+      "Get notified when a customer buys a plan (plan_purchased)",
+      "Notify customers when their plan expires / Avise 3 dias antes de um plano expirar (plan_expiring)",
+      "Notify customers when their plan is canceled (plan_canceled)",
+      "Meetings: confirmação, lembrete, cancelamento e reagendamento"
+    ],
+    "observacao": "Nenhuma automação do Wix menciona 360 ou RotinIA Semestral/Anual no nome. Automações de WhatsApp NÃO aparecem no Wix: devem estar em ferramenta externa (a verificar com a Pâmela)."
+  },
+  "redirecionamentos": [
+    { "from": "/webinar-registration-1", "to": "/a-rotina-ideal" },
+    { "from": "/webinar-registration", "to": "/clube-de-maes" },
+    { "from": "/cópia-a-rotina-ideal", "to": "/clube-de-maes" },
+    { "from": "/about-7", "to": "/politicas" },
+    { "from": "/cópia-políticas", "to": "/guia-completo-do-sono" },
+    { "from": "/rastreio-1", "to": "/rastreio" },
+    { "from": "/general-5", "to": "/e-books" }
+  ],
+  "apps_instalados": ["Wix Stores V3", "Pricing Plans", "Online Programs", "Forms", "Forms & Payments", "Gift Cards", "Groups", "Invoices V1", "Members Area", "Pay Links", "Payments", "Promote SEO", "Velo (ativo)"],
+  "nao_coberto_por_este_backup": [
+    "HTML/seções da página pública (pendente: host www.pamelapissutti.com bloqueado na rede desta sessão)",
+    "App RotinIA e assistente Sofia (rodam fora da API consultada)",
+    "Agenda de videochamadas (planilha ROTINA no Drive) e automações de WhatsApp",
+    "Mídias do site"
+  ]
+}
